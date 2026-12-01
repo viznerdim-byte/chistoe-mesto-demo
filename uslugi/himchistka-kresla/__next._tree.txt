@@ -1,5 +1,5 @@
-:HL["/chistoe-mesto-demo/_next/static/css/7c8a05d7c38db947.css","style"]
+:HL["/chistoe-mesto-demo/_next/static/css/d2fd063c8fe69ec4.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"himchistka-kresla","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"uslugi","h":131168,"c":"$Q2"}]]
-0:{"b":"mBEtgXv21jW1kCrrjY--Q","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"uMZpx3Ef45Ic8id5SKB2U","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
