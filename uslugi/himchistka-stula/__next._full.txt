@@ -1,0 +1,25 @@
+1:"$Sreact.fragment"
+2:I[9814,[],""]
+3:I[7292,[],""]
+9:I[5327,[],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[5327,[],"$c"]
+f:"MetadataBoundary"
+10:I[5327,[],"$f"]
+12:I[9550,[],"default",1]
+:HL["/chistoe-mesto-demo/_next/static/css/7c8a05d7c38db947.css","style"]
+5:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L8",null,["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"slug","t":"d","k":"himchistka-stula","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q7"}]]
+4:[["children",{"s":"uslugi","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"}]]
+0:{"P":null,"c":["","uslugi","himchistka-stula",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/chistoe-mesto-demo/_next/static/css/7c8a05d7c38db947.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","header",null,{"className":"topbar","children":["$","div",null,{"className":"shell topbar-inner","children":[["$","a",null,{"className":"brand brand-small","href":"/chistoe-mesto-demo/","aria-label":"Чистое место, главная","onClick":"$undefined","children":[false,["$","span",null,{"children":["Чистое место",["$","span",null,{"className":"brand-dot","children":"."}]]}]]}],["$","nav",null,{"className":"site-nav","aria-label":"Основное меню","children":[["$","a",null,{"href":"/chistoe-mesto-demo/uslugi/","children":"Услуги и цены"}],["$","a",null,{"href":"/chistoe-mesto-demo/?contact=1","children":"Связь"}]]}]]}]}],["$","main",null,{"className":"shell main info-page","children":[["$","h1",null,{"className":"page-title","children":"Страница недоступна"}],["$","p",null,{"className":"info-lead","children":"Актуальные услуги и расчёт стоимости доступны в каталоге."}],["$","a",null,{"className":"primary","href":"/chistoe-mesto-demo/#services","children":"К услугам"}]]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"mBEtgXv21jW1kCrrjY--Q"}
+13:"static/chunks/379-8330bb5009ce4d4d.js"
+14:"static/chunks/app/uslugi/%5Bslug%5D/page-6d861de4fd18e140.js"
+15:I[4502,["379","$13","24","$14"],"ServicePageView"]
+5:C
+8:["$","$L15",null,{"id":"chair"}]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#fcfcfa"}],["$","meta","3",{"name":"color-scheme","content":"only light"}]]
+16:I[4318,[],"IconMark"]
+b:null
+11:[["$","title","0",{"children":"Химчистка стульев — Чистое место"}],["$","meta","1",{"name":"description","content":"Рассчитайте чистку мягких сидений и спинок за один стул или за комплект."}],["$","link","2",{"rel":"manifest","href":"/chistoe-mesto-demo/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Чистое место"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","7",{"rel":"icon","href":"/chistoe-mesto-demo/icons/icon-192.png"}],["$","link","8",{"rel":"apple-touch-icon","href":"/chistoe-mesto-demo/icons/apple.png"}],["$","$L16","9",{}]]

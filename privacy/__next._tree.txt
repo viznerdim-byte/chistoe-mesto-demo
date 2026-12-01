@@ -1,0 +1,4 @@
+:HL["/chistoe-mesto-demo/_next/static/css/7c8a05d7c38db947.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"privacy","h":96,"c":"$Q2"}]]
+0:{"b":"mBEtgXv21jW1kCrrjY--Q","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
